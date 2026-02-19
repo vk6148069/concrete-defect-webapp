@@ -1,0 +1,25 @@
+# ========= Python =========
+venv/
+__pycache__/
+*.pyc
+.env
+
+# ========= FastAPI =========
+*.log
+
+# ========= Node / React =========
+node_modules/
+dist/
+build/
+
+# ========= AI Models =========
+*.pt
+*.onnx
+*.h5
+
+# ========= OS =========
+.DS_Store
+Thumbs.db
+
+# ========= VS Code =========
+.vscode/
